@@ -1,0 +1,1182 @@
+---
+// El Matador restaurant profile page
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Matador - Restaurant Profile</title>
+</head>
+<body>
+    <div class="restaurant-profile">
+        <!-- Header -->
+        <header class="profile-header">
+            <a href="/" class="back-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </a>
+            <h1 class="header-title">Restaurant Profile</h1>
+            <button class="share-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 8a3 3 0 100-6 3 3 0 000 6zM6 15a3 3 0 100-6 3 3 0 000 6zM18 22a3 3 0 100-6 3 3 0 000 6zM8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </header>
+
+        <!-- Hero Image Carousel -->
+        <div class="hero-carousel">
+            <div class="carousel-images">
+                <img src="/RESTAURANTS/spanish-restaurant.png" alt="El Matador" class="hero-image active" />
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <div class="hero-info">
+                <span class="featured-badge">FEATURED</span>
+                <div class="hero-rating">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    <span>4.6 (824)</span>
+                </div>
+                <h2 class="restaurant-title">El Matador</h2>
+                <p class="restaurant-subtitle">Authentic Spanish Cuisine</p>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <nav class="tabs-nav">
+            <button class="tab-btn active" data-tab="menu">Digital Menu</button>
+            <button class="tab-btn" data-tab="history">Our Story</button>
+            <button class="tab-btn" data-tab="location">Location</button>
+        </nav>
+
+        <!-- Content Container -->
+        <div class="content-container">
+            <!-- Menu Tab -->
+            <div class="tab-content active" id="menu-tab">
+                <!-- Rating Section -->
+                <div class="rating-section">
+                    <div class="rating-header">
+                        <div class="rating-score">
+                            <h3>4.6</h3>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E63946">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E63946">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E63946">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E63946">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#A8DADC">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </div>
+                                <p class="reviews-count">824 REVIEWS</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-bars">
+                        <div class="rating-bar">
+                            <span class="bar-label">5</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 65%"></div>
+                            </div>
+                            <span class="bar-percentage">65%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="bar-label">4</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 25%"></div>
+                            </div>
+                            <span class="bar-percentage">25%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="bar-label">3</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 7%"></div>
+                            </div>
+                            <span class="bar-percentage">7%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="bar-label">2</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 2%"></div>
+                            </div>
+                            <span class="bar-percentage">2%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="bar-label">1</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 1%"></div>
+                            </div>
+                            <span class="bar-percentage">1%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Section -->
+                <div class="menu-section">
+                    <div class="menu-header">
+                        <h3>Seasonal Menu</h3>
+                    </div>
+
+                    <!-- Menu Categories -->
+                    <div class="menu-categories">
+                        <button class="category-btn active" data-category="popular">Popular</button>
+                        <button class="category-btn" data-category="starters">Starters</button>
+                        <button class="category-btn" data-category="main">Main Course</button>
+                        <button class="category-btn" data-category="desserts">Desserts</button>
+                    </div>
+
+                    <!-- Menu Items -->
+                    <div class="menu-items">
+                        <!-- POPULAR ITEMS -->
+                        <div class="menu-item" data-category="popular">
+                            <img src="/MATADOR/paella.jpg" alt="Paella Valenciana" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Paella Valenciana</h4>
+                                    <span class="item-price">$28</span>
+                                </div>
+                                <p class="item-description">Traditional Spanish rice dish with saffron, chicken, rabbit, and fresh vegetables from Valencia</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="popular">
+                            <img src="/MATADOR/jamón.avif" alt="Jamón Ibérico" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Jamón Ibérico de Bellota</h4>
+                                    <span class="item-price">$35</span>
+                                </div>
+                                <p class="item-description">Premium acorn-fed Iberian ham, hand-sliced and served with artisan bread and tomato</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="popular">
+                            <img src="/MATADOR/pulpo.avif" alt="Pulpo a la Gallega" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Pulpo a la Gallega</h4>
+                                    <span class="item-price">$32</span>
+                                </div>
+                                <p class="item-description">Galician-style octopus with paprika, olive oil, and sea salt on crispy potatoes</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="popular">
+                            <img src="/MATADOR/croquetas.avif" alt="Croquetas" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Croquetas de Jamón</h4>
+                                    <span class="item-price">$18</span>
+                                </div>
+                                <p class="item-description">Crispy ham croquettes with creamy béchamel filling, served with aioli (6 pieces)</p>
+                            </div>
+                        </div>
+
+                        <!-- STARTERS -->
+                        <div class="menu-item" data-category="starters">
+                            <img src="/MATADOR/croquetas.avif" alt="Croquetas" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Croquetas de Jamón</h4>
+                                    <span class="item-price">$18</span>
+                                </div>
+                                <p class="item-description">Crispy ham croquettes with creamy béchamel filling, served with aioli (6 pieces)</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="starters">
+                            <img src="/MATADOR/gambas.avif" alt="Gambas al Ajillo" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Gambas al Ajillo</h4>
+                                    <span class="item-price">$22</span>
+                                </div>
+                                <p class="item-description">Sizzling garlic shrimp cooked in olive oil with dried chilies, served with crusty bread</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="starters">
+                            <img src="/MATADOR/pan-tomate.avif" alt="Pan con Tomate" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Pan con Tomate</h4>
+                                    <span class="item-price">$12</span>
+                                </div>
+                                <p class="item-description">Toasted rustic bread rubbed with fresh tomato, garlic, and drizzled with extra virgin olive oil</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="starters">
+                            <img src="/MATADOR/quesos.avif" alt="Tabla de Quesos" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Tabla de Quesos Españoles</h4>
+                                    <span class="item-price">$24</span>
+                                </div>
+                                <p class="item-description">Selection of artisan Spanish cheeses including Manchego, Cabrales, and Mahón with quince paste</p>
+                            </div>
+                        </div>
+
+                        <!-- MAIN COURSE -->
+                        <div class="menu-item" data-category="main">
+                            <img src="/MATADOR/paella.jpg" alt="Paella Valenciana" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Paella Valenciana</h4>
+                                    <span class="item-price">$28</span>
+                                </div>
+                                <p class="item-description">Traditional Spanish rice dish with saffron, chicken, rabbit, and fresh vegetables from Valencia</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="main">
+                            <img src="/MATADOR/cordero.jpg" alt="Cordero Asado" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Cordero Asado</h4>
+                                    <span class="item-price">$38</span>
+                                </div>
+                                <p class="item-description">Slow-roasted lamb shoulder with rosemary, garlic, and roasted root vegetables</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="main">
+                            <img src="/MATADOR/bacalao.avif" alt="Bacalao al Pil Pil" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Bacalao al Pil Pil</h4>
+                                    <span class="item-price">$34</span>
+                                </div>
+                                <p class="item-description">Cod fish in emulsified garlic and olive oil sauce, a Basque Country specialty</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="main">
+                            <img src="/MATADOR/arroz-negro.avif" alt="Arroz Negro" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Arroz Negro</h4>
+                                    <span class="item-price">$30</span>
+                                </div>
+                                <p class="item-description">Black rice with squid ink, calamari, and aioli, a Mediterranean delicacy</p>
+                            </div>
+                        </div>
+
+                        <!-- DESSERTS -->
+                        <div class="menu-item" data-category="desserts">
+                            <img src="/MATADOR/crema.jpg" alt="Crema Catalana" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Crema Catalana</h4>
+                                    <span class="item-price">$12</span>
+                                </div>
+                                <p class="item-description">Traditional Catalan custard with caramelized sugar crust, flavored with cinnamon and lemon</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="desserts">
+                            <img src="/MATADOR/churros.jpg" alt="Churros con Chocolate" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Churros con Chocolate</h4>
+                                    <span class="item-price">$14</span>
+                                </div>
+                                <p class="item-description">Crispy fried dough pastries served with thick hot chocolate for dipping</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="desserts">
+                            <img src="/MATADOR/tarta-santiago.jpg" alt="Tarta de Santiago" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Tarta de Santiago</h4>
+                                    <span class="item-price">$13</span>
+                                </div>
+                                <p class="item-description">Galician almond cake with powdered sugar cross, gluten-free and deliciously moist</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-category="desserts">
+                            <img src="/MATADOR/flan.jpg" alt="Flan" class="item-image" />
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <h4 class="item-name">Flan Casero</h4>
+                                    <span class="item-price">$11</span>
+                                </div>
+                                <p class="item-description">Homemade caramel custard with vanilla, silky smooth and perfectly sweet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Tab -->
+            <div class="tab-content" id="history-tab">
+                <div class="history-section">
+                    <h3>Our Story</h3>
+                    <p>El Matador brings the authentic flavors of Spain to your table. Founded in 2018, our restaurant was born from a passion for traditional Spanish cuisine and a commitment to using only the finest ingredients, many imported directly from Spain.</p>
+                    <p>Our Executive Chef, Javier Martínez, has over 20 years of experience working in Michelin-starred restaurants across Barcelona and Madrid. His culinary journey began in the kitchens of his grandmother's tavern in Andalusia, where he learned the time-honored techniques that define Spanish cooking.</p>
+                    <p>At El Matador, we believe in honoring tradition while embracing innovation. Each dish tells a story of Spanish culture, from the sunny coasts of Valencia to the mountains of Galicia. We source our ingredients with care: our olive oil comes from century-old groves in Jaén, our saffron from La Mancha, and our seafood is delivered fresh daily from Spanish markets.</p>
+                    <p>Our intimate dining room, adorned with Spanish tiles and wrought iron, creates an atmosphere that transports you to a traditional Spanish taberna. Whether you're enjoying our signature paella, savoring premium Iberian ham, or indulging in our house-made sangria, every visit to El Matador is a celebration of Spanish gastronomy.</p>
+                </div>
+            </div>
+
+            <!-- Location Tab -->
+            <div class="tab-content" id="location-tab">
+                <div class="location-section">
+                    <h3>Location</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4842181728836!2d-3.7075825!3d40.4200168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42288a2f0c0821%3A0x3e21a3d6c2a6a1c9!2sGran%20V%C3%ADa%2C%2045%2C%2028013%20Madrid%2C%20Spain!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="address-info">
+                        <p class="address-text">Gran Vía, 45</p>
+                        <p class="address-subtext">28013 Madrid, Spain</p>
+                    </div>
+                    <div class="hours-section">
+                        <h4>Opening Hours</h4>
+                        <div class="hours-list">
+                            <div class="hours-row">
+                                <span>Monday - Thursday</span>
+                                <span>12:00 PM - 11:00 PM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Friday - Saturday</span>
+                                <span>12:00 PM - 12:00 AM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span>
+                                <span>12:00 PM - 10:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-section">
+                        <h4>Contact Information</h4>
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <span>+34 000 000 000</span>
+                            </div>
+                            <div class="contact-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <span>reservations@elmatador.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fixed Bottom Reservation -->
+        <div class="fixed-reservation">
+            <div class="reservation-info">
+                <p class="reservation-label">BOOK TODAY</p>
+                <p class="reservation-time">8:30 PM • 2 people</p>
+            </div>
+            <button class="reserve-btn" onclick="window.open('https://el-matador-d31x.vercel.app/', '_blank')">
+                Make Reservation
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: #F1FAEE;
+    }
+
+    .restaurant-profile {
+        max-width: 1200px;
+        margin: 0 auto;
+        background-color: #F1FAEE;
+        min-height: 100vh;
+        padding-bottom: 100px;
+    }
+
+    /* Header */
+    .profile-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 3rem;
+        background-color: white;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .header-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #1D3557;
+    }
+
+    .back-btn, .share-btn {
+        background: none;
+        border: none;
+        padding: 0.5rem;
+        cursor: pointer;
+        color: #1D3557;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        transition: all 0.2s;
+    }
+
+    .back-btn:hover, .share-btn:hover {
+        transform: scale(1.1);
+        color: #457B9D;
+    }
+
+    /* Hero Carousel */
+    .hero-carousel {
+        position: relative;
+        height: 500px;
+        overflow: hidden;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .carousel-dots {
+        position: absolute;
+        bottom: 120px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+    }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.5);
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+    .dot:hover {
+        background-color: rgba(255, 255, 255, 0.8);
+    }
+
+    .dot.active {
+        background-color: white;
+        width: 24px;
+        border-radius: 4px;
+    }
+
+    .hero-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 3rem;
+        background: linear-gradient(to top, rgba(29, 53, 87, 0.9), transparent);
+        color: white;
+    }
+
+    .featured-badge {
+        display: inline-block;
+        background-color: #E63946;
+        color: white;
+        padding: 6px 16px;
+        border-radius: 16px;
+        font-size: 0.875rem;
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+
+    .hero-rating {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+    }
+
+    .restaurant-title {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .restaurant-subtitle {
+        font-size: 1.25rem;
+        opacity: 0.9;
+    }
+
+    /* Tabs Navigation */
+    .tabs-nav {
+        display: flex;
+        background-color: white;
+        border-bottom: 1px solid #A8DADC;
+        position: sticky;
+        top: 73px;
+        z-index: 50;
+        padding: 0 3rem;
+    }
+
+    .tab-btn {
+        flex: 1;
+        padding: 1.25rem;
+        background: none;
+        border: none;
+        border-bottom: 3px solid transparent;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #457B9D;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+    .tab-btn:hover {
+        color: #E63946;
+    }
+
+    .tab-btn.active {
+        color: #E63946;
+        border-bottom-color: #E63946;
+    }
+
+    /* Content */
+    .content-container {
+        padding: 3rem;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .tab-content {
+        display: none;
+    }
+
+    .tab-content.active {
+        display: block;
+        animation: fadeIn 0.3s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Rating Section */
+    .rating-section {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 16px;
+        margin-bottom: 2rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #A8DADC;
+    }
+
+    .rating-header {
+        margin-bottom: 1.5rem;
+    }
+
+    .rating-score {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .rating-score h3 {
+        font-size: 4rem;
+        font-weight: 700;
+        color: #1D3557;
+    }
+
+    .rating-details {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .stars {
+        display: flex;
+        gap: 4px;
+    }
+
+    .reviews-count {
+        font-size: 0.875rem;
+        color: #E63946;
+        font-weight: 600;
+    }
+
+    .rating-bars {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .rating-bar {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .bar-label {
+        font-size: 1rem;
+        color: #457B9D;
+        width: 30px;
+        font-weight: 500;
+    }
+
+    .bar-container {
+        flex: 1;
+        height: 10px;
+        background-color: #F1FAEE;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+    .bar-fill {
+        height: 100%;
+        background-color: #E63946;
+        transition: width 0.3s;
+    }
+
+    .bar-percentage {
+        font-size: 1rem;
+        color: #457B9D;
+        width: 50px;
+        text-align: right;
+        font-weight: 500;
+    }
+
+    /* Menu Section */
+    .menu-section {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #A8DADC;
+    }
+
+    .menu-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .menu-header h3 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #1D3557;
+    }
+
+    .menu-categories {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+    }
+
+    .menu-categories::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .menu-categories::-webkit-scrollbar-thumb {
+        background-color: #A8DADC;
+        border-radius: 2px;
+    }
+
+    .category-btn {
+        padding: 0.75rem 1.5rem;
+        border: none;
+        border-radius: 24px;
+        background-color: #F1FAEE;
+        color: #457B9D;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: all 0.2s;
+    }
+
+    .category-btn:hover {
+        background-color: #A8DADC;
+        color: #1D3557;
+    }
+
+    .category-btn.active {
+        background-color: #E63946;
+        color: white;
+    }
+
+    /* Menu Items */
+    .menu-items {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .menu-item {
+        display: flex;
+        gap: 1.5rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid #A8DADC;
+        animation: slideIn 0.3s ease-out;
+    }
+
+    .menu-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .menu-item.hidden {
+        display: none;
+    }
+
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .item-image {
+        width: 150px;
+        height: 150px;
+        border-radius: 16px;
+        object-fit: cover;
+        flex-shrink: 0;
+        border: 2px solid #A8DADC;
+    }
+
+    .item-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin-bottom: 0.75rem;
+    }
+
+    .item-name {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #1D3557;
+    }
+
+    .item-price {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #E63946;
+        white-space: nowrap;
+    }
+
+    .item-description {
+        font-size: 1rem;
+        color: #457B9D;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+        flex-grow: 1;
+    }
+
+    .add-btn {
+        background: none;
+        border: 2px solid #E63946;
+        color: #E63946;
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+        align-self: flex-start;
+    }
+
+    .add-btn:hover {
+        background-color: #E63946;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+    }
+
+    /* History Section */
+    .history-section {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #A8DADC;
+    }
+
+    .history-section h3 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #1D3557;
+        margin-bottom: 1.5rem;
+    }
+
+    .history-section p {
+        font-size: 1.125rem;
+        color: #457B9D;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+    }
+
+    .history-section p:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Location Section */
+    .location-section {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #A8DADC;
+    }
+
+    .location-section h3 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #1D3557;
+        margin-bottom: 1.5rem;
+    }
+
+    .location-section h4 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #1D3557;
+        margin-bottom: 1rem;
+        margin-top: 2rem;
+    }
+
+    .map-container {
+        width: 100%;
+        height: 300px;
+        background-color: #A8DADC;
+        border-radius: 16px;
+        margin-bottom: 1.5rem;
+        overflow: hidden;
+    }
+
+    .map-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .address-info {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .address-text {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #1D3557;
+        margin-bottom: 0.5rem;
+    }
+
+    .address-subtext {
+        font-size: 1rem;
+        color: #457B9D;
+        margin-bottom: 1.5rem;
+    }
+
+    .hours-section,
+    .contact-section {
+        margin-top: 2rem;
+        padding-top: 2rem;
+        border-top: 1px solid #A8DADC;
+    }
+
+    .hours-list,
+    .contact-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .hours-row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 1rem;
+        color: #457B9D;
+    }
+
+    .hours-row span:first-child {
+        font-weight: 500;
+        color: #1D3557;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 1rem;
+        color: #457B9D;
+    }
+
+    .contact-item svg {
+        color: #E63946;
+    }
+
+    /* Fixed Reservation */
+    .fixed-reservation {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        max-width: 1200px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 1.5rem 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+        border-top: 2px solid #A8DADC;
+    }
+
+    .reservation-info {
+        flex: 1;
+    }
+
+    .reservation-label {
+        font-size: 0.875rem;
+        color: #457B9D;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .reservation-time {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #1D3557;
+    }
+
+    .reserve-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 1rem 2rem;
+        background-color: #E63946;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 1.125rem;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+    .reserve-btn:hover {
+        background-color: #D62839;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+    }
+
+    @media (max-width: 768px) {
+        .restaurant-profile {
+            max-width: 100%;
+        }
+
+        .profile-header {
+            padding: 1rem;
+        }
+
+        .header-title {
+            font-size: 1.1rem;
+        }
+
+        .hero-carousel {
+            height: 280px;
+        }
+
+        .hero-info {
+            padding: 1.5rem;
+        }
+
+        .restaurant-title {
+            font-size: 1.75rem;
+        }
+
+        .restaurant-subtitle {
+            font-size: 0.95rem;
+        }
+
+        .tabs-nav {
+            padding: 0 1rem;
+            top: 60px;
+        }
+
+        .tab-btn {
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .content-container {
+            padding: 1.5rem;
+        }
+
+        .rating-score {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .rating-score h3 {
+            font-size: 3rem;
+        }
+
+        .menu-header h3,
+        .history-section h3,
+        .location-section h3 {
+            font-size: 1.25rem;
+        }
+
+        .menu-item {
+            flex-direction: column;
+        }
+
+        .item-image {
+            width: 100%;
+            height: 200px;
+        }
+
+        .item-name {
+            font-size: 1.1rem;
+        }
+
+        .item-price {
+            font-size: 1.1rem;
+        }
+
+        .item-description {
+            font-size: 0.95rem;
+        }
+
+        .fixed-reservation {
+            padding: 1rem 1.5rem;
+        }
+
+        .reservation-time {
+            font-size: 1rem;
+        }
+
+        .reserve-btn {
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+        }
+
+        .hours-row {
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+    }
+    </style>
+
+    <script>
+        // Tabs functionality
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabButtons.forEach((btn, index) => {
+            btn.addEventListener('click', () => {
+                tabButtons.forEach(b => b.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+
+                btn.classList.add('active');
+                tabContents[index].classList.add('active');
+            });
+        });
+
+        // Category buttons functionality with filtering
+        const categoryButtons = document.querySelectorAll('.category-btn');
+        const menuItems = document.querySelectorAll('.menu-item');
+        
+        // Función para filtrar elementos del menú
+        function filterMenuItems(selectedCategory) {
+            menuItems.forEach(item => {
+                const itemCategory = item.getAttribute('data-category');
+                
+                if (itemCategory === selectedCategory) {
+                    item.classList.remove('hidden');
+                    // Force reflow for animation
+                    void item.offsetWidth;
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+        
+        // Filtrar al cargar la página para mostrar solo "popular"
+        document.addEventListener('DOMContentLoaded', () => {
+            filterMenuItems('popular');
+        });
+        
+        categoryButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active button
+                categoryButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // Get selected category
+                const selectedCategory = btn.getAttribute('data-category');
+                
+                // Filter menu items
+                filterMenuItems(selectedCategory);
+            });
+        });
+    </script>
+</body>
+</html>

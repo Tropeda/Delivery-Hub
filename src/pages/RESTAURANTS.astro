@@ -1,0 +1,324 @@
+---
+// Tu página principal con los restaurantes
+---
+
+<section class="featured-restaurants">
+    <div class="section-header">
+        <h2 class="section-title">Featured Restaurants</h2>
+        <div class="view-toggles">
+            <button class="toggle-btn active" aria-label="Grid view">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+                    <rect x="3" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+                    <rect x="13" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+                    <rect x="13" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+            <button class="toggle-btn" aria-label="List view">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="8" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="8" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="8" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="3" y1="6" x2="4" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="3" y1="12" x2="4" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="3" y1="18" x2="4" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="restaurants-grid">
+        <!-- Restaurant 1 -->
+        <div class="restaurant-card">
+            <div class="restaurant-image">
+                <img src="/RESTAURANTS/italian-restaurant.avif" alt="The Artisan Kitchen" />
+                <span class="rating-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    4.9
+                </span>
+            </div>
+            <div class="restaurant-info">
+                <h3 class="restaurant-name">The Artisan Kitchen</h3>
+                <p class="restaurant-meta">Italian • 20-30 min</p>
+                <span class="badge badge-premium">PREMIUM</span>
+            </div>
+        </div>
+
+        <!-- Restaurant 2 -->
+        <div class="restaurant-card">
+            <div class="restaurant-image">
+                <img src="/RESTAURANTS/japanese-restaurant.avif" alt="Neo Tokyo Sushi" />
+                <span class="rating-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    4.7
+                </span>
+            </div>
+            <div class="restaurant-info">
+                <h3 class="restaurant-name">Neo Tokyo Sushi</h3>
+                <p class="restaurant-meta">Japanese • 15-25 min</p>
+                <span class="badge badge-free-delivery">FREE DELIVERY</span>
+            </div>
+        </div>
+
+        <!-- Restaurant 3 -->
+        <div class="restaurant-card">
+            <div class="restaurant-image">
+                <img src="/RESTAURANTS/burguer-restaurant.avif" alt="Gourmet Burger Lab" />
+                <span class="rating-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    4.8
+                </span>
+            </div>
+            <div class="restaurant-info">
+                <h3 class="restaurant-name">Gourmet Burger Lab</h3>
+                <p class="restaurant-meta">American • 25-40 min</p>
+                <span class="badge badge-popular">POPULAR</span>
+            </div>
+        </div>
+
+        <!-- Restaurant 4  -->
+        <a href="/MATADOR" class="restaurant-card-link">
+            <div class="restaurant-card">
+                <div class="restaurant-image">
+                    <img src="/RESTAURANTS/spanish-restaurant.png" alt="El Matador" />
+                    <span class="rating-badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        4.6
+                    </span>
+                </div>
+                <div class="restaurant-info">
+                    <h3 class="restaurant-name">El Matador</h3>
+                    <p class="restaurant-meta">Spanish • 10-20 min</p>
+                    <span class="badge badge-new">NEW</span>
+                </div>
+            </div>
+        </a>
+    </div>
+</section>
+
+<style>
+.featured-restaurants {
+    padding: 3rem 0;  
+    background-color: #F1FAEE;
+    width: 100%;  
+}
+
+.section-header,
+.restaurants-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 8rem; 
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1D3557;
+    margin: 0;
+}
+
+.view-toggles {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.toggle-btn {
+    width: 44px;
+    height: 44px;
+    border: 2px solid #E5E7EB;
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #6B7280;
+    transition: all 0.2s;
+}
+
+.toggle-btn:hover {
+    border-color: #457B9D;
+    color: #457B9D;
+}
+
+.toggle-btn.active {
+    background-color: #1D3557;
+    border-color: #1D3557;
+    color: white;
+}
+
+.restaurants-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.restaurant-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.restaurant-card {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.restaurant-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+.restaurant-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.restaurant-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.restaurant-card:hover .restaurant-image img {
+    transform: scale(1.05);
+}
+
+.rating-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: white;
+    color: #1D3557;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rating-badge svg {
+    color: #E63946;
+}
+
+.restaurant-info {
+    padding: 1.25rem;
+}
+
+.restaurant-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1D3557;
+    margin: 0 0 0.5rem 0;
+}
+
+.restaurant-meta {
+    font-size: 0.95rem;
+    color: #457B9D;
+    margin: 0 0 1rem 0;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-premium {
+    background-color: #D1FAE5;
+    color: #059669;
+}
+
+.badge-free-delivery {
+    background-color: #DBEAFE;
+    color: #2563EB;
+}
+
+.badge-popular {
+    background-color: #FEE2E2;
+    color: #DC2626;
+}
+
+.badge-new {
+    background-color: #FED7AA;
+    color: #EA580C;
+}
+
+@media (max-width: 1024px) {
+    .section-header,
+    .restaurants-grid {
+        padding: 0 4rem;
+    }
+    
+    .restaurants-grid {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-header,
+    .restaurants-grid {
+        padding: 0 1rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .restaurants-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .restaurant-image {
+        height: 180px;
+    }
+}
+</style>
+
+<script>
+    const toggleButtons = document.querySelectorAll('.toggle-btn');
+    const restaurantsGrid = document.querySelector('.restaurants-grid');
+
+    toggleButtons.forEach((btn, index) => {
+        btn.addEventListener('click', () => {
+            toggleButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            if (index === 0) {
+                restaurantsGrid.style.gridTemplateColumns = 'repeat(2, 1fr)';
+            } else {
+                restaurantsGrid.style.gridTemplateColumns = '1fr';
+            }
+        });
+    });
+</script>
